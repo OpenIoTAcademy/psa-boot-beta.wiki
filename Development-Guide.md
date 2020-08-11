@@ -1,8 +1,13 @@
 Herkesin yine kendi branch i ile calismasi gerekiyor.
+
 Lokal Master branchine gecin once :
- git checkout master
+
+`git checkout master`
+
 2. Remote Master branchindeki tum guncellemeleri lokal master branchiniz alin.
- git pull --rebase origin master
+
+` git pull --rebase origin master`
+
 3. Son guncel lokal master'dan branchinizi yaratin. Branch ismi soyle olmalidir. T-{TicketNo}, yani Github da Issue no 12 ise, branch ismi T-12 olmalidir.
  git checkout -b T-12
 4. Ticket da belirtilen gorevi tamamlayin ve degisikliklerinizi commit edin.
