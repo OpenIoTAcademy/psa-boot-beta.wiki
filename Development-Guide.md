@@ -2,7 +2,7 @@ Herkesin yine kendi branch i ile calismasi gerekiyor.
 
 Lokal Master branchine gecin once :
 
-`git checkout master`
+> git checkout master
 
 2. Remote Master branchindeki tum guncellemeleri lokal master branchiniz alin.
 
