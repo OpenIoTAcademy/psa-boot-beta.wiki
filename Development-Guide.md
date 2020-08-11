@@ -1,6 +1,6 @@
 Herkesin yine kendi branch i ile calismasi gerekiyor.
 
-Lokal Master branchine gecin once :
+1. Lokal Master branchine gecin once :
 
 > git checkout master
 
