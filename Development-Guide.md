@@ -1,88 +1,15 @@
-Create your own branch
-
- > git checkout -b {NEW_BRANCH_NAME}
-
-Gosh! You have done your modifications. You are great but let's see is everything ok? Run the unit tests first.
-
-make unittest TEST_MODULE={PATH_OF_YOUR_MODULE}
-
-All of your tests passed, great. And how about code coverage of your Unit Tests. Is it less than 100%, please go back home and finish your homework and try again until code coverage reaches 100%.
-
-You are so cool and your module works great. But you need to pass last step, bro. Check all system stability.
-
-make check_all
-
-Everything is OK and there is no even warning from analysis tools? What the hell is going on? We force this guy but is he still there?
-
-Ok mate, you are the best and send your code us and let's show how code is written by a superhero?
-
-Commit your codes, first.
-
-git commit -am "T-{TicketNo} : Your comments for changes"
-
-You can be the best developer ever but still, we are the boss and we have some rules. Your commit comments must start with the following prefix
-
-T-{TicketNo} ; example if ticket number is 999 your comment must be like that git commit -am "T-999 : Commit Message"
-
-Everything has not done yet; while you have been developing your code, another superhero might merge their codes to the master branch just before you. You have to get all the changes.
-
-git pull --rebase origin master
-
-Surprise! You have conflicts. Fix them and try again.
-
-You might commit new things to solve issues but we do not want to see a lot of commits for a ticket; each ticket should have a single commit. Squash all commits into a single commit using git squash. (For details, see Open IoT Academy Git Tutorial and see section 3.1 and come back once you have done)
-
-You are the Gollum for us which keeps the ring and you have to give ring us to save the middle earth, but we need to validate your ring so put it in a remote branch.
-
-git push origin {LOCAL_BRANCH}:{REMOTE_BRANCH}
-
-We are sorry, we tricked you, you still have a long way.
-
-Create a Pull Request in GITHUB using "New Pull Request" button in main page. Select your branch in the next window and create a pull request.
-
-In that phase,
-
-Continuous Integration(CI) tool, runs make check_all command in your pull request and show results in your pull request. Luck guy, CI does everything for you. But you have to see following nice picture in your pull request.
-img
-
-You have passed our server tests and still alive but it is just a computer, man.
-
-Now, it is time to meet Olympus Gods: Code Review.
-
-When gods add bugs or comments, you have to fix all of them.
-
-Commit in Local (git commit -am "Comment about code review fixes!")
-Push to remote (git push origin {LOCAL_BRANCH}:{REMOTE_BRANCH})
-Do not squash fix commits until code review done.
-
-Good boy, you have done whatever asked. As a gift, Gods closed your code review.
-
-Well done. You have successfully completed your task.
-
-You can go home and take a rest now. We will merge your changes into Open IoT Academy master branch.
-
-Good job!
-
-Are you a lazy guy and is this guide is long to read for you! Do not worry,! Following items are summary of summary for you.
-
-git clone https://github.com/OpenIoTAcademy/<REPO_NAME>.git
-
-git checkout -b {NEW_BRANCH_NAME}
-
-make unittest TEST_MODULE={PATH_OF_YOUR_MODULE}
-
-make check_all
-
-git commit -am "T-{TicketNo} : Your comments for changes"
-
-git pull --rebase origin master
-
-git push origin {LOCAL_BRANCH}:{REMOTE_BRANCH}
-
-Create a Pull Request in GITHUB using "New Pull Request" button in the main page.
-
-Wait to pass CI Tests
-
-Fix all Code review issues and close the Code Review.
-
-That's all! You are done!
+Herkesin yine kendi branch i ile calismasi gerekiyor.
+Lokal Master branchine gecin once :
+ git checkout master
+2. Remote Master branchindeki tum guncellemeleri lokal master branchiniz alin.
+ git pull --rebase origin master
+3. Son guncel lokal master'dan branchinizi yaratin. Branch ismi soyle olmalidir. T-{TicketNo}, yani Github da Issue no 12 ise, branch ismi T-12 olmalidir.
+ git checkout -b T-12
+4. Ticket da belirtilen gorevi tamamlayin ve degisikliklerinizi commit edin.
+ git commit -am "Commit message"
+Commit mesajin formati ise soyledir :
+T-{TicketNo} : Ticket Description
+5. Tum degisikleri remote a push edin
+ git push origin T-12:T-12
+(tabi yukaridaki branch ismi sizin branchiniz olmali)
+6. sonra da Pull Request olusturun lutfen
