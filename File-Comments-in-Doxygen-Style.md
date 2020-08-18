@@ -1,46 +1,49 @@
 
-`/*******************************************************************************`
- `*`
- `* @file <FILE_NAME>`
- `*`
- `* @brief a brief description about the file`
- `*`
- `*`
- `******************************************************************************`
- `*`
- `* Copyright (c) 2020 Open IoT Academy`
- `*`
- `* Unauthorised copying of this file, via any medium is strictly prohibited.`
- `*`
- `******************************************************************************/`
+```
+/*******************************************************************************
+ *
+ * @file <FILE_NAME>
+ *
+ * @brief a brief description about the file
+ *
+ *
+ ******************************************************************************
+ *
+ * Copyright (c) 2020 Open IoT Academy
+ *
+ * Unauthorised copying of this file, via any medium is strictly prohibited.
+ *
+ ******************************************************************************/
 
-`/********************************* INCLUDES ***********************************/`
+/********************************* INCLUDES ***********************************/
 
-`// #include "example.h"`
+// #include "example.h"
 
-`/***************************** MACRO DEFINITIONS ******************************/`
+/***************************** MACRO DEFINITIONS ******************************/
 
-`// #define EXAMPLE_DEF 123`
+// #define EXAMPLE_DEF 123
 
-`/***************************** TYPE DEFINITIONS *******************************/`
+/***************************** TYPE DEFINITIONS *******************************/
 
-`// typedef int status_t;`
+// typedef int status_t;
 
-`/**************************** FUNCTION PROTOTYPES *****************************/`
-`// void functionx(void);`
+/**************************** FUNCTION PROTOTYPES *****************************/
+// void functionx(void);
 
-`/******************************** VARIABLES ***********************************/`
+/******************************** VARIABLES ***********************************/
 
-`// uint32_t globalVariableX;`
+// uint32_t globalVariableX;
 
-`/**************************** PRIVATE FUNCTIONS ******************************/`
+/**************************** PRIVATE FUNCTIONS ******************************/
 
-`static void privateFunction() `
-`{`
-`}`
+static void privateFunction() 
+{
+}
 
-`/****************************  PUBLIC FUNCTIONS ******************************/`
+/****************************  PUBLIC FUNCTIONS ******************************/
 
-`void Function() `
-`{`
-`}`
+void Function() 
+{
+}
+
+```
