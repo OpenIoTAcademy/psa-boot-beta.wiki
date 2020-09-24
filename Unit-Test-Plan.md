@@ -6,7 +6,7 @@ There could be also test cases defined by the programmer such as Positive, Negat
 ### 2. Test Cases
 #### 2.1. Positive Test Cases
 ##### 2.1.1 Decryption with Valid Package: 
-    In this case, we use a valid package which is encrypted with the encryption key. In this case, the decrypted image must be the same with the expected plain image value.
+> In this case, we use a valid package which is encrypted with the encryption key. In this case, the decrypted image must be the same with the expected plain image value.
 ##### 2.1.2 Authentication with Valid Package: 
     In this case, we use a valid package which is signed with the signing private key. In this case, the image must be authenticated using the signing public key. 
 
