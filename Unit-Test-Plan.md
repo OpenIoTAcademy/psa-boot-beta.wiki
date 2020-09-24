@@ -21,7 +21,7 @@ There could be also testing cases defined by the programmer such as Positive, Ne
 ##### 2.2.2 Decryption with Invalid IV: 
 > In this case, we use an invalid package which has an invalid IV(Initialisation Vector). In this case, the decrypted image must not be the same with the expected plain image value. 
 ##### 2.2.3 Decryption with Invalid Signature: 
-> In this case, we use an invalid package which it is invalid signature.In this case, the decrypted image must not be the same with the expected plain image value.
+> In this case, we use an invalid package that has an invalid signature. In this case, the decrypted image must not be the same as the expected plain image value. 
 
 
 **TBD**: Please add more negative test about decryption and authentication here
