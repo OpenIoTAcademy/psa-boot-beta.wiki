@@ -1,7 +1,7 @@
 ### 1. Overview
-This document describes the Unit Test Plan for PSA Boot Beta project. 
+This document describes the Unit Test Plan for the PSA Boot Beta project. 
 PSA Boot is a secure bootloader project designed and implemented according to PSA Trusted Boot Spec (TBD, write the exact name of the spec with the version). The unit tests must consider requirements from the spec.
-There could be also test cases defined by the programmer such as Positive, Negative, Corner etc.
+There could be also testing cases defined by the programmer such as Positive, Negative, Corner, etc.
 
 ### 2. Test Cases
 
@@ -19,8 +19,11 @@ There could be also test cases defined by the programmer such as Positive, Negat
 ##### 2.2.1 Decryption with Invalid Image: 
 > In this case, we use an invalid package which is not encrypted with the encryption key. In this case, the decrypted image must not be the same with the expected plain image value. 
 ##### 2.2.2 Decryption with Invalid IV: 
-> In this case, we use an invalid package which has invalid IV(Initialisation Vector). In this case, the decrypted image must not be the same with the expected plain image value. 
+> In this case, we use an invalid package which has an invalid IV(Initialisation Vector). In this case, the decrypted image must not be the same with the expected plain image value. 
+##### 2.2.3 Decryption with Invalid Signature: 
+> In this case, we use an invalid package which it is invalid signature.In this case, the decrypted image must not be the same with the expected plain image value.
 
-**TBD** : Please add more negative test about decryption and authentication here
+
+**TBD**: Please add more negative test about decryption and authentication here
 
 ***
