@@ -22,11 +22,12 @@ There could be also testing cases defined by the programmer such as Positive, Ne
 > In this case, we use an invalid package that has an invalid IV(Initialisation Vector). In this case, the decrypted image must not be the same as the expected plain image value. 
 ##### 2.2.3 Decryption with Invalid Signature: 
 > In this case, we use an invalid package that has an invalid signature. In this case, the decrypted image must not be the same as the expected plain image value. 
-#### 2.2.4 Decryption with Invalid Prefix:
+##### 2.2.4 Decryption with Invalid Prefix:
 > In this case, we use an invalid package that has an invalid prefix. Prefix means that a unique word given by an author. In this case, the decrypted image must not be the same as the expected plain image value. 
-#### 2.2.4 Decryption with Invalid Size:
-> In this case, we use an invalid package that has an invalid size. In this case, the decrypted image must not be the same as the expected plain image value. 
-
+##### 2.2.5 Decryption with Wrong Size:
+> In this case, we use an invalid package that has a wrong size. In this case, the decrypted image must not be the same as the expected plain image value. 
+##### 2.2.6 Authentication with Invalid Signature:
+> In this case, we use an invalid package that has an invalid signature. In this case, the image must not be authenticated using the signing public key.
 **TBD**: Please add more negative test about decryption and authentication here
 
 ***
